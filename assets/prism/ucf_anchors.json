@@ -1,0 +1,1122 @@
+[
+  {
+    "category": "Normal",
+    "description": "A regular street scene with pedestrians walking peacefully on the sidewalk."
+  },
+  {
+    "category": "Normal",
+    "description": "Surveillance view of a busy intersection with normal traffic flow."
+  },
+  {
+    "category": "Normal",
+    "description": "People walking casually in a public area without any aggressive behavior."
+  },
+  {
+    "category": "Normal",
+    "description": "Vehicles moving steadily along the road adhering to traffic rules."
+  },
+  {
+    "category": "Normal",
+    "description": "A quiet street corner at night with minimal activity and no unusual events."
+  },
+  {
+    "category": "Normal",
+    "description": "Shoppers entering and exiting stores in a normal, orderly manner."
+  },
+  {
+    "category": "Normal",
+    "description": "A group of people standing and talking on the roadside peacefully."
+  },
+  {
+    "category": "Normal",
+    "description": "Routine urban monitoring showing standard daily activities of citizens."
+  },
+  {
+    "category": "Normal",
+    "description": "Pedestrians waiting for the traffic light to change at a crosswalk."
+  },
+  {
+    "category": "Normal",
+    "description": "A wide-angle view of a city street with no anomalous events detected."
+  },
+  {
+    "category": "Normal",
+    "description": "Normal background activity including trees waving in the wind."
+  },
+  {
+    "category": "Normal",
+    "description": "Crowd moving naturally through a walkway during rush hour."
+  },
+  {
+    "category": "Normal",
+    "description": "Bicycles and cars sharing the road in a lawful and safe manner."
+  },
+  {
+    "category": "Normal",
+    "description": "Surveillance footage of a public square with ordinary social interactions."
+  },
+  {
+    "category": "Normal",
+    "description": "A peaceful neighborhood street with residents going about their day."
+  },
+  {
+    "category": "Normal",
+    "description": "People jogging or exercising in a park area captured by CCTV."
+  },
+  {
+    "category": "Normal",
+    "description": "Public transport vehicles picking up passengers at a bus stop."
+  },
+  {
+    "category": "Normal",
+    "description": "A bustling market street with vendors and customers interacting normally."
+  },
+  {
+    "category": "Normal",
+    "description": "Cars parked legally along the side of the road with no disturbance."
+  },
+  {
+    "category": "Normal",
+    "description": "Standard CCTV footage showing a calm environment with no threats."
+  },
+  {
+    "category": "abuse",
+    "description": "A person physically abusing an animal in a public space."
+  },
+  {
+    "category": "abuse",
+    "description": "An individual repeatedly hitting a helpless victim or animal."
+  },
+  {
+    "category": "abuse",
+    "description": "Footage showing cruel behavior or mistreatment of a living being."
+  },
+  {
+    "category": "abuse",
+    "description": "A person kicking and beating a dog on the sidewalk."
+  },
+  {
+    "category": "abuse",
+    "description": "Surveillance capturing an adult physically mistreating a child."
+  },
+  {
+    "category": "abuse",
+    "description": "An act of cruelty where someone is forcefully hurting a pet."
+  },
+  {
+    "category": "abuse",
+    "description": "A person dragging and striking a victim repeatedly."
+  },
+  {
+    "category": "abuse",
+    "description": "Aggressive behavior directed towards a defenseless animal."
+  },
+  {
+    "category": "abuse",
+    "description": "Video evidence of animal cruelty in an urban environment."
+  },
+  {
+    "category": "abuse",
+    "description": "A person using an object to beat an animal or person."
+  },
+  {
+    "category": "abuse",
+    "description": "Visible physical abuse occurring in an open area."
+  },
+  {
+    "category": "abuse",
+    "description": "An individual acting violently towards a small animal."
+  },
+  {
+    "category": "abuse",
+    "description": "Harsh physical treatment of a subordinate or victim."
+  },
+  {
+    "category": "abuse",
+    "description": "A person inflicting pain on a dog in a back alley."
+  },
+  {
+    "category": "abuse",
+    "description": "Unjustified physical aggression towards a helpless entity."
+  },
+  {
+    "category": "abuse",
+    "description": "A scene showing the mistreatment and hitting of an animal."
+  },
+  {
+    "category": "abuse",
+    "description": "Someone repeatedly slapping or punching a victim who is not fighting back."
+  },
+  {
+    "category": "abuse",
+    "description": "Violent behavior demonstrating abuse of power over a victim."
+  },
+  {
+    "category": "abuse",
+    "description": "A person aggressively handling and hurting a pet."
+  },
+  {
+    "category": "abuse",
+    "description": "CCTV footage of persistent physical abuse."
+  },
+  {
+    "category": "arrest",
+    "description": "Police officers restraining a suspect on the ground."
+  },
+  {
+    "category": "arrest",
+    "description": "Law enforcement making an arrest and handcuffing an individual."
+  },
+  {
+    "category": "arrest",
+    "description": "A suspect being chased and apprehended by security forces."
+  },
+  {
+    "category": "arrest",
+    "description": "Officers forcing a person into a police patrol car."
+  },
+  {
+    "category": "arrest",
+    "description": "A person being detained by uniformed officers."
+  },
+  {
+    "category": "arrest",
+    "description": "Police holding a suspect against a wall for searching."
+  },
+  {
+    "category": "arrest",
+    "description": "Surveillance of a suspect surrendering to police."
+  },
+  {
+    "category": "arrest",
+    "description": "A group of officers taking a criminal into custody."
+  },
+  {
+    "category": "arrest",
+    "description": "An individual being tackled by law enforcement agents."
+  },
+  {
+    "category": "arrest",
+    "description": "Handcuffing a suspect after a pursuit."
+  },
+  {
+    "category": "arrest",
+    "description": "Police questioning and then detaining a person."
+  },
+  {
+    "category": "arrest",
+    "description": "Officers escorting a handcuffed individual away."
+  },
+  {
+    "category": "arrest",
+    "description": "A suspect resisting arrest before being subdued."
+  },
+  {
+    "category": "arrest",
+    "description": "Law enforcement securing a crime scene and arresting a perpetrator."
+  },
+  {
+    "category": "arrest",
+    "description": "A person being read their rights and handcuffed."
+  },
+  {
+    "category": "arrest",
+    "description": "Two officers grabbing a suspect and restraining them."
+  },
+  {
+    "category": "arrest",
+    "description": "A police intervention resulting in the arrest of a man."
+  },
+  {
+    "category": "arrest",
+    "description": "The process of arresting a suspect captured on camera."
+  },
+  {
+    "category": "arrest",
+    "description": "Police neutralizing a threat and making an arrest."
+  },
+  {
+    "category": "arrest",
+    "description": "A suspect lying face down while being handcuffed by police."
+  },
+  {
+    "category": "arson",
+    "description": "A person intentionally setting fire to a vehicle or building."
+  },
+  {
+    "category": "arson",
+    "description": "Smoke and flames appearing suddenly due to a malicious act."
+  },
+  {
+    "category": "arson",
+    "description": "An individual using an incendiary device to start a fire."
+  },
+  {
+    "category": "arson",
+    "description": "Pouring gasoline on a car and lighting it on fire."
+  },
+  {
+    "category": "arson",
+    "description": "A sudden eruption of fire caused by a Molotov cocktail."
+  },
+  {
+    "category": "arson",
+    "description": "Surveillance showing a person starting a fire in a store."
+  },
+  {
+    "category": "arson",
+    "description": "Flames engulfing a property after suspicious activity."
+  },
+  {
+    "category": "arson",
+    "description": "An arsonist lighting a fire in a public trash bin."
+  },
+  {
+    "category": "arson",
+    "description": "Someone throwing a burning object into a building."
+  },
+  {
+    "category": "arson",
+    "description": "Unexplained fire starting rapidly in a parked car."
+  },
+  {
+    "category": "arson",
+    "description": "A person running away after setting something on fire."
+  },
+  {
+    "category": "arson",
+    "description": "The ignition of a flammable substance by a criminal."
+  },
+  {
+    "category": "arson",
+    "description": "Fire spreading quickly from a source of arson."
+  },
+  {
+    "category": "arson",
+    "description": "An individual purposefully igniting debris near a house."
+  },
+  {
+    "category": "arson",
+    "description": "Visuals of a firebomb being thrown."
+  },
+  {
+    "category": "arson",
+    "description": "A criminal act involving the burning of property."
+  },
+  {
+    "category": "arson",
+    "description": "Smoke rising after a person manipulates a fuel container."
+  },
+  {
+    "category": "arson",
+    "description": "Intentional destruction of property using fire."
+  },
+  {
+    "category": "arson",
+    "description": "A person lighting a fuse or flammable liquid."
+  },
+  {
+    "category": "arson",
+    "description": "Footage of an arson attack on a commercial establishment."
+  },
+  {
+    "category": "assault",
+    "description": "One person physically attacking another with punches or kicks."
+  },
+  {
+    "category": "assault",
+    "description": "A sudden act of violence where an individual strikes a victim."
+  },
+  {
+    "category": "assault",
+    "description": "Surveillance capturing a physical altercation initiated by an aggressor."
+  },
+  {
+    "category": "assault",
+    "description": "A person slapping and shoving another individual forcefully."
+  },
+  {
+    "category": "assault",
+    "description": "An unprovoked physical attack on a pedestrian."
+  },
+  {
+    "category": "assault",
+    "description": "Someone beating a victim who is lying on the ground."
+  },
+  {
+    "category": "assault",
+    "description": "Aggressive bodily harm being inflicted on a person."
+  },
+  {
+    "category": "assault",
+    "description": "A violent assault involving hitting and kicking."
+  },
+  {
+    "category": "assault",
+    "description": "One individual grabbing and throwing another to the ground."
+  },
+  {
+    "category": "assault",
+    "description": "A physical confrontation where one person attacks the other."
+  },
+  {
+    "category": "assault",
+    "description": "An assailant striking a victim with an object."
+  },
+  {
+    "category": "assault",
+    "description": "Repeated punching directed at a person's head or body."
+  },
+  {
+    "category": "assault",
+    "description": "A brawl where one person is clearly assaulting another."
+  },
+  {
+    "category": "assault",
+    "description": "Video showing a person being knocked down by an attacker."
+  },
+  {
+    "category": "assault",
+    "description": "Physical violence occurring in a hallway or room."
+  },
+  {
+    "category": "assault",
+    "description": "An aggressor chasing and tackling a victim to assault them."
+  },
+  {
+    "category": "assault",
+    "description": "Someone violently pushing and striking a passerby."
+  },
+  {
+    "category": "assault",
+    "description": "A person being cornered and beaten by an attacker."
+  },
+  {
+    "category": "assault",
+    "description": "Assault involving forceful physical contact."
+  },
+  {
+    "category": "assault",
+    "description": "The act of physically hurting another person captured on video."
+  },
+  {
+    "category": "burglary",
+    "description": "A person breaking into a store or house through a window."
+  },
+  {
+    "category": "burglary",
+    "description": "Unauthorized entry into a property with intent to steal."
+  },
+  {
+    "category": "burglary",
+    "description": "Someone prying open a door or smashing glass to enter a building."
+  },
+  {
+    "category": "burglary",
+    "description": "A burglar climbing over a fence to access a home."
+  },
+  {
+    "category": "burglary",
+    "description": "Thieves forcing open a locked gate at night."
+  },
+  {
+    "category": "burglary",
+    "description": "A person entering a closed office illegally."
+  },
+  {
+    "category": "burglary",
+    "description": "Surveillance showing a break-in through the back door."
+  },
+  {
+    "category": "burglary",
+    "description": "Someone using a crowbar to open a secure entrance."
+  },
+  {
+    "category": "burglary",
+    "description": "An intruder sneaking into a warehouse after hours."
+  },
+  {
+    "category": "burglary",
+    "description": "Breaking and entering a residential property."
+  },
+  {
+    "category": "burglary",
+    "description": "A hooded figure smashing a storefront window to enter."
+  },
+  {
+    "category": "burglary",
+    "description": "Unauthorized access into a restricted area for theft."
+  },
+  {
+    "category": "burglary",
+    "description": "A burglar picking a lock to enter a building."
+  },
+  {
+    "category": "burglary",
+    "description": "Someone climbing through a ventilation shaft or window."
+  },
+  {
+    "category": "burglary",
+    "description": "The act of breaking into a facility captured on CCTV."
+  },
+  {
+    "category": "burglary",
+    "description": "Intruders exploring a house with flashlights."
+  },
+  {
+    "category": "burglary",
+    "description": "Forced entry into a commercial building."
+  },
+  {
+    "category": "burglary",
+    "description": "A person sneaking into a garage to steal items."
+  },
+  {
+    "category": "burglary",
+    "description": "Burglary in progress showing forced entry."
+  },
+  {
+    "category": "burglary",
+    "description": "Criminals breaking glass doors to raid a shop."
+  },
+  {
+    "category": "explosion",
+    "description": "A sudden blast causing debris and smoke in a public area."
+  },
+  {
+    "category": "explosion",
+    "description": "A violent explosion destroying property and causing panic."
+  },
+  {
+    "category": "explosion",
+    "description": "Fire and shockwaves resulting from a detonated device."
+  },
+  {
+    "category": "explosion",
+    "description": "A car exploding in the middle of a street."
+  },
+  {
+    "category": "explosion",
+    "description": "A bomb detonation captured on surveillance camera."
+  },
+  {
+    "category": "explosion",
+    "description": "Thick smoke and fire erupting from an industrial site."
+  },
+  {
+    "category": "explosion",
+    "description": "An explosion shattering windows and damaging buildings."
+  },
+  {
+    "category": "explosion",
+    "description": "Debris flying through the air after a loud blast."
+  },
+  {
+    "category": "explosion",
+    "description": "A sudden fireball erupting from a gas leak or bomb."
+  },
+  {
+    "category": "explosion",
+    "description": "The moment of an explosion causing structural collapse."
+  },
+  {
+    "category": "explosion",
+    "description": "People running away from a sudden blast site."
+  },
+  {
+    "category": "explosion",
+    "description": "A planted device detonating in a crowded area."
+  },
+  {
+    "category": "explosion",
+    "description": "Video footage of a chemical plant explosion."
+  },
+  {
+    "category": "explosion",
+    "description": "Smoke billowing rapidly after a detonation."
+  },
+  {
+    "category": "explosion",
+    "description": "A blast wave knocking people and objects over."
+  },
+  {
+    "category": "explosion",
+    "description": "Explosive materials igniting and causing destruction."
+  },
+  {
+    "category": "explosion",
+    "description": "A sudden release of energy causing a loud boom and fire."
+  },
+  {
+    "category": "explosion",
+    "description": "The aftermath of an explosion with smoke and fire."
+  },
+  {
+    "category": "explosion",
+    "description": "A localized blast destroying a specific target."
+  },
+  {
+    "category": "explosion",
+    "description": "Uncontrolled fire and explosion in a public space."
+  },
+  {
+    "category": "fighting",
+    "description": "A group of people engaging in a physical brawl."
+  },
+  {
+    "category": "fighting",
+    "description": "Two or more individuals exchanging blows in a street fight."
+  },
+  {
+    "category": "fighting",
+    "description": "Disorderly conduct involving multiple people fighting aggressively."
+  },
+  {
+    "category": "fighting",
+    "description": "A chaotic scene of people punching and kicking each other."
+  },
+  {
+    "category": "fighting",
+    "description": "Gang violence breaking out in a public area."
+  },
+  {
+    "category": "fighting",
+    "description": "People wrestling and fighting on the ground."
+  },
+  {
+    "category": "fighting",
+    "description": "A bar fight spilling out onto the street."
+  },
+  {
+    "category": "fighting",
+    "description": "Multiple individuals attacking each other in a riot."
+  },
+  {
+    "category": "fighting",
+    "description": "Surveillance of a violent confrontation between groups."
+  },
+  {
+    "category": "fighting",
+    "description": "People using objects as weapons during a fight."
+  },
+  {
+    "category": "fighting",
+    "description": "A brawl involving grabbing, hitting, and shoving."
+  },
+  {
+    "category": "fighting",
+    "description": "Two men trading punches in a parking lot."
+  },
+  {
+    "category": "fighting",
+    "description": "A large group fighting in a shopping mall."
+  },
+  {
+    "category": "fighting",
+    "description": "Physical conflict involving multiple participants."
+  },
+  {
+    "category": "fighting",
+    "description": "A sudden outbreak of violence in a crowd."
+  },
+  {
+    "category": "fighting",
+    "description": "People trying to break up a fight between two individuals."
+  },
+  {
+    "category": "fighting",
+    "description": "Aggressive fighting behavior captured on CCTV."
+  },
+  {
+    "category": "fighting",
+    "description": "A street fight causing public disturbance."
+  },
+  {
+    "category": "fighting",
+    "description": "Individuals clashing violently in an urban setting."
+  },
+  {
+    "category": "fighting",
+    "description": "Video evidence of a physical altercation involving several people."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "Two vehicles colliding at an intersection."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A car crashing into a pedestrian or a roadside object."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "Vehicles spinning out of control or hitting obstacles on the road."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A motorcycle crashing into a car turning left."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A heavy truck losing control and hitting other vehicles."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A car failing to stop and crashing into the rear of another car."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "Pedestrians being struck by a fast-moving vehicle."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A multi-vehicle pileup on a highway or street."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A car skidding off the road and hitting a wall."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "Surveillance of a traffic collision involving a bus."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A vehicle flipping over after a high-speed crash."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "Bicyclist being hit by a car at a crosswalk."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A head-on collision between two automobiles."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A car driving onto the sidewalk and hitting people."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "Traffic accident causing damage to vehicles and property."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A driver losing control and crashing into a storefront."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "Vehicles colliding due to running a red light."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "A minor fender bender escalating into a crash."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "The moment of impact during a road traffic accident."
+  },
+  {
+    "category": "RoadAccidents",
+    "description": "Debris flying after a violent car crash."
+  },
+  {
+    "category": "robbery",
+    "description": "A person threatening a cashier or pedestrian for money."
+  },
+  {
+    "category": "robbery",
+    "description": "An armed individual demanding valuables from a victim."
+  },
+  {
+    "category": "robbery",
+    "description": "A mugging incident occurring in a surveillance zone."
+  },
+  {
+    "category": "robbery",
+    "description": "Someone holding a weapon and demanding cash."
+  },
+  {
+    "category": "robbery",
+    "description": "Robbers entering a bank and threatening staff."
+  },
+  {
+    "category": "robbery",
+    "description": "A person grabbing a victim and demanding their wallet."
+  },
+  {
+    "category": "robbery",
+    "description": "Armed robbery of a convenience store."
+  },
+  {
+    "category": "robbery",
+    "description": "An attacker threatening a victim with a knife."
+  },
+  {
+    "category": "robbery",
+    "description": "Two people cornering a victim to rob them."
+  },
+  {
+    "category": "robbery",
+    "description": "A masked individual jumping over a counter to rob a shop."
+  },
+  {
+    "category": "robbery",
+    "description": "The act of holding up a store at gunpoint."
+  },
+  {
+    "category": "robbery",
+    "description": "Someone being forced to hand over their phone and money."
+  },
+  {
+    "category": "robbery",
+    "description": "A robbery involving physical intimidation and weapons."
+  },
+  {
+    "category": "robbery",
+    "description": "Criminals raiding a jewelry store."
+  },
+  {
+    "category": "robbery",
+    "description": "A person pointing a gun at a cashier."
+  },
+  {
+    "category": "robbery",
+    "description": "Surveillance of a violent theft where the victim is threatened."
+  },
+  {
+    "category": "robbery",
+    "description": "Robbers demanding money from a cash register."
+  },
+  {
+    "category": "robbery",
+    "description": "A mugger attacking a pedestrian for their bag."
+  },
+  {
+    "category": "robbery",
+    "description": "Theft involving threat of force or violence."
+  },
+  {
+    "category": "robbery",
+    "description": "An armed hold-up captured on security camera."
+  },
+  {
+    "category": "shooting",
+    "description": "A person firing a gun in a public place."
+  },
+  {
+    "category": "shooting",
+    "description": "Surveillance footage capturing the act of shooting a firearm."
+  },
+  {
+    "category": "shooting",
+    "description": "Armed violence involving the discharge of a weapon."
+  },
+  {
+    "category": "shooting",
+    "description": "Muzzle flashes seen from a gun being fired."
+  },
+  {
+    "category": "shooting",
+    "description": "People fleeing in panic as shots are fired."
+  },
+  {
+    "category": "shooting",
+    "description": "A gunman walking and shooting in a street."
+  },
+  {
+    "category": "shooting",
+    "description": "A drive-by shooting incident on a road."
+  },
+  {
+    "category": "shooting",
+    "description": "Someone pulling out a gun and firing at a target."
+  },
+  {
+    "category": "shooting",
+    "description": "Gunfire causing damage to property and people."
+  },
+  {
+    "category": "shooting",
+    "description": "An active shooter situation in a commercial area."
+  },
+  {
+    "category": "shooting",
+    "description": "A person aiming and shooting a handgun."
+  },
+  {
+    "category": "shooting",
+    "description": "Bullet impacts visible on walls or glass."
+  },
+  {
+    "category": "shooting",
+    "description": "The sound and visual of gunfire in a surveillance video."
+  },
+  {
+    "category": "shooting",
+    "description": "A standoff involving the exchange of gunfire."
+  },
+  {
+    "category": "shooting",
+    "description": "An individual discharging a rifle in public."
+  },
+  {
+    "category": "shooting",
+    "description": "Panic ensuing after a gun is fired."
+  },
+  {
+    "category": "shooting",
+    "description": "A security camera recording a shooting incident."
+  },
+  {
+    "category": "shooting",
+    "description": "Someone firing shots into a crowd."
+  },
+  {
+    "category": "shooting",
+    "description": "The act of using a firearm to commit a crime."
+  },
+  {
+    "category": "shooting",
+    "description": "Visual evidence of a shooting event."
+  },
+  {
+    "category": "shoplifting",
+    "description": "A person taking items from a store shelf and hiding them."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Theft of merchandise from a retail shop without paying."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Surveillance of a customer concealing products to steal them."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Someone putting items into their pocket inside a store."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Hiding unpaid goods in a backpack or bag."
+  },
+  {
+    "category": "shoplifting",
+    "description": "A person walking out of a supermarket without paying."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Shoplifter removing security tags from clothing."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Taking products and concealing them under a jacket."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Someone acting suspiciously while hiding store items."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Theft of cosmetics or electronics from a shelf."
+  },
+  {
+    "category": "shoplifting",
+    "description": "A group working together to distract staff and shoplift."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Surveillance footage of inventory theft by a 'customer'."
+  },
+  {
+    "category": "shoplifting",
+    "description": "A person eating food in a store and leaving without paying."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Shoplifting involving switching price tags."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Walking past the checkout with unpaid items."
+  },
+  {
+    "category": "shoplifting",
+    "description": "A person stuffing goods into their pants."
+  },
+  {
+    "category": "shoplifting",
+    "description": "The act of stealing goods from a display rack."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Security camera catching a shoplifter in the act."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Someone filling a bag with items and running out."
+  },
+  {
+    "category": "shoplifting",
+    "description": "Concealing merchandise to avoid payment."
+  },
+  {
+    "category": "stealing",
+    "description": "A person snatching a bag or item from another person."
+  },
+  {
+    "category": "stealing",
+    "description": "Theft of personal property from an unattended area."
+  },
+  {
+    "category": "stealing",
+    "description": "An individual running away after grabbing someone's belongings."
+  },
+  {
+    "category": "stealing",
+    "description": "Pickpocketing a wallet from a unsuspecting victim."
+  },
+  {
+    "category": "stealing",
+    "description": "Someone taking a laptop from a coffee shop table."
+  },
+  {
+    "category": "stealing",
+    "description": "Theft of a bicycle parked on the street."
+  },
+  {
+    "category": "stealing",
+    "description": "A person grabbing a phone from someone's hand and running."
+  },
+  {
+    "category": "stealing",
+    "description": "Stealing a package from a front porch."
+  },
+  {
+    "category": "stealing",
+    "description": "An individual quietly taking a bag left on a bench."
+  },
+  {
+    "category": "stealing",
+    "description": "Surveillance of a thief snatching a purse."
+  },
+  {
+    "category": "stealing",
+    "description": "Someone taking items from an open car window."
+  },
+  {
+    "category": "stealing",
+    "description": "Theft of valuables without the owner noticing."
+  },
+  {
+    "category": "stealing",
+    "description": "A person grabbing merchandise and fleeing without threat."
+  },
+  {
+    "category": "stealing",
+    "description": "Stealing items from a construction site."
+  },
+  {
+    "category": "stealing",
+    "description": "An opportunistic theft of unattended goods."
+  },
+  {
+    "category": "stealing",
+    "description": "Someone walking away with property that isn't theirs."
+  },
+  {
+    "category": "stealing",
+    "description": "The act of taking someone else's property stealthily."
+  },
+  {
+    "category": "stealing",
+    "description": "A snatch-and-run theft captured on video."
+  },
+  {
+    "category": "stealing",
+    "description": "Stealing a motorcycle or scooter."
+  },
+  {
+    "category": "stealing",
+    "description": "Criminal taking an item and quickly leaving the scene."
+  },
+  {
+    "category": "vandalism",
+    "description": "Someone spraying graffiti or defacing public property."
+  },
+  {
+    "category": "vandalism",
+    "description": "An individual intentionally damaging a parked vehicle."
+  },
+  {
+    "category": "vandalism",
+    "description": "Destruction of public assets like windows or street signs."
+  },
+  {
+    "category": "vandalism",
+    "description": "Smashing the windshield of a car with a bat."
+  },
+  {
+    "category": "vandalism",
+    "description": "Kicking and breaking a glass door or window."
+  },
+  {
+    "category": "vandalism",
+    "description": "A group vandalizing a bus stop or shelter."
+  },
+  {
+    "category": "vandalism",
+    "description": "Someone keying or scratching a parked car."
+  },
+  {
+    "category": "vandalism",
+    "description": "Throwing rocks at streetlights or cameras."
+  },
+  {
+    "category": "vandalism",
+    "description": "Defacing a wall with spray paint."
+  },
+  {
+    "category": "vandalism",
+    "description": "Intentional destruction of a public phone booth."
+  },
+  {
+    "category": "vandalism",
+    "description": "Breaking the mirrors of a parked motorcycle."
+  },
+  {
+    "category": "vandalism",
+    "description": "Ripping down posters or signs in a public area."
+  },
+  {
+    "category": "vandalism",
+    "description": "Damaging park benches or equipment."
+  },
+  {
+    "category": "vandalism",
+    "description": "Someone smashing a storefront window for no reason."
+  },
+  {
+    "category": "vandalism",
+    "description": "The act of vandalizing a statue or monument."
+  },
+  {
+    "category": "vandalism",
+    "description": "Destroying private property in a parking lot."
+  },
+  {
+    "category": "vandalism",
+    "description": "A person slashing tires of a vehicle."
+  },
+  {
+    "category": "vandalism",
+    "description": "Vandalism involving overturning trash cans."
+  },
+  {
+    "category": "vandalism",
+    "description": "Breaking fences or barriers."
+  },
+  {
+    "category": "vandalism",
+    "description": "Malicious damage to property captured on video."
+  }
+]

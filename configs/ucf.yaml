@@ -1,0 +1,8 @@
+train_list: ../list/ucf/train.csv
+test_list: ../list/ucf/test.csv
+visual_prefix: ../data/ucf/pe
+text_prefix: ../data/ucf/simcse
+gt_dic_path: ../data/ucf/frame_labels.pkl
+text_bank_path: ../data/ucf/abnormal_simcse.npy
+prism_first_cache: ../data/ucf/prism_routing.npz
+distill_teacher_cache: ../outputs/ucf/seed{seed}/target.npz

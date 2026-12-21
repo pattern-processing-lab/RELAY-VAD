@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+outputs/
+data/*/pe/
+data/*/simcse/
+.ruff_cache/

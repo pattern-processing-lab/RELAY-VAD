@@ -1,0 +1,562 @@
+[
+  {
+    "category": "Normal",
+    "description": "Normal video footage of a daily life scene with standard lighting"
+  },
+  {
+    "category": "Normal",
+    "description": "A video recording of a peaceful environment without violence"
+  },
+  {
+    "category": "Normal",
+    "description": "Standard quality video clip showing routine human activity"
+  },
+  {
+    "category": "Normal",
+    "description": "Background scenery with steady camera movement"
+  },
+  {
+    "category": "Normal",
+    "description": "A shot of people interacting normally in a public or private space"
+  },
+  {
+    "category": "Normal",
+    "description": "Video footage showing a calm street, room, or building"
+  },
+  {
+    "category": "Normal",
+    "description": "Generic daylight video with natural lighting conditions"
+  },
+  {
+    "category": "Normal",
+    "description": "Night time footage with street lights and ambient noise"
+  },
+  {
+    "category": "Normal",
+    "description": "Interior shot of a building with people walking calmly"
+  },
+  {
+    "category": "Normal",
+    "description": "Exterior view of a city landscape or natural scenery"
+  },
+  {
+    "category": "Normal",
+    "description": "A cinematic scene from a movie showing dialogue or walking"
+  },
+  {
+    "category": "Normal",
+    "description": "Video game footage of navigation or non-combat gameplay"
+  },
+  {
+    "category": "Normal",
+    "description": "Surveillance camera feed monitoring a quiet area"
+  },
+  {
+    "category": "Normal",
+    "description": "Handheld camera video of a personal vlog or travel"
+  },
+  {
+    "category": "Normal",
+    "description": "Dashboard camera view of driving on a road safely"
+  },
+  {
+    "category": "Normal",
+    "description": "Broadcast footage of a standard sports or news event"
+  },
+  {
+    "category": "Normal",
+    "description": "Low resolution video with some digital noise but no chaos"
+  },
+  {
+    "category": "Normal",
+    "description": "High definition video with sharp details of objects"
+  },
+  {
+    "category": "Normal",
+    "description": "Unedited raw video footage of a common calm scene"
+  },
+  {
+    "category": "Normal",
+    "description": "Visual context showing a stable environment"
+  },
+  {
+    "category": "fighting",
+    "description": "Two people exchanging rapid punches"
+  },
+  {
+    "category": "fighting",
+    "description": "Group wrestling and grappling on the ground"
+  },
+  {
+    "category": "fighting",
+    "description": "Martial arts street fight with kicking"
+  },
+  {
+    "category": "fighting",
+    "description": "Swinging bats or sticks at another person"
+  },
+  {
+    "category": "fighting",
+    "description": "Chaotic brawl involving multiple people"
+  },
+  {
+    "category": "fighting",
+    "description": "A person being tackled and punched"
+  },
+  {
+    "category": "fighting",
+    "description": "Hair pulling and scratching in a fight"
+  },
+  {
+    "category": "fighting",
+    "description": "A bar fight with chairs being thrown"
+  },
+  {
+    "category": "fighting",
+    "description": "Gang violence with group rushing tactics"
+  },
+  {
+    "category": "fighting",
+    "description": "A person being knocked out cold"
+  },
+  {
+    "category": "fighting",
+    "description": "Stomping on a person during a fight"
+  },
+  {
+    "category": "fighting",
+    "description": "A knife fight with stabbing motions"
+  },
+  {
+    "category": "fighting",
+    "description": "People rolling on the floor hitting each other"
+  },
+  {
+    "category": "fighting",
+    "description": "A person headbutting another"
+  },
+  {
+    "category": "fighting",
+    "description": "Aggressive shoving escalating to blows"
+  },
+  {
+    "category": "fighting",
+    "description": "Security guard subduing a violent suspect"
+  },
+  {
+    "category": "fighting",
+    "description": "A boxing match turning into a riot"
+  },
+  {
+    "category": "fighting",
+    "description": "School hallway fight with crowd watching"
+  },
+  {
+    "category": "fighting",
+    "description": "A person dodging punches and countering"
+  },
+  {
+    "category": "fighting",
+    "description": "Two or more people exchanging punches"
+  },
+  {
+    "category": "shooting",
+    "description": "Visible muzzle flash from a gun"
+  },
+  {
+    "category": "shooting",
+    "description": "Person recoiling from the force of firing"
+  },
+  {
+    "category": "shooting",
+    "description": "Smoke puff ejecting from gun barrel"
+  },
+  {
+    "category": "shooting",
+    "description": "Active shooter walking with a weapon"
+  },
+  {
+    "category": "shooting",
+    "description": "Sparks flying from bullet impacts"
+  },
+  {
+    "category": "shooting",
+    "description": "A person falling suddenly as if shot"
+  },
+  {
+    "category": "shooting",
+    "description": "CCTV of a robbery with a handgun"
+  },
+  {
+    "category": "shooting",
+    "description": "A drive-by shooting from a car window"
+  },
+  {
+    "category": "shooting",
+    "description": "Sniper taking aim from a hidden spot"
+  },
+  {
+    "category": "shooting",
+    "description": "Automatic weapon fire with shell casings"
+  },
+  {
+    "category": "shooting",
+    "description": "Police officers drawing guns and firing"
+  },
+  {
+    "category": "shooting",
+    "description": "A person dual-wielding pistols"
+  },
+  {
+    "category": "shooting",
+    "description": "Shotgun blast causing damage"
+  },
+  {
+    "category": "shooting",
+    "description": "A person running while shooting backward"
+  },
+  {
+    "category": "shooting",
+    "description": "Visuals of bullet holes appearing on a wall"
+  },
+  {
+    "category": "shooting",
+    "description": "A gun battle with people taking cover"
+  },
+  {
+    "category": "shooting",
+    "description": "An execution style shooting visual"
+  },
+  {
+    "category": "shooting",
+    "description": "A person loading a magazine into a rifle"
+  },
+  {
+    "category": "shooting",
+    "description": "Tracer rounds visible in the dark"
+  },
+  {
+    "category": "shooting",
+    "description": "Visual muzzle flash from a firearm"
+  },
+  {
+    "category": "riot",
+    "description": "Mob throwing rocks and bricks"
+  },
+  {
+    "category": "riot",
+    "description": "Crowd smashing store windows and looting"
+  },
+  {
+    "category": "riot",
+    "description": "Police in riot gear clashing with protesters"
+  },
+  {
+    "category": "riot",
+    "description": "Burning barricades blocking the street"
+  },
+  {
+    "category": "riot",
+    "description": "Tear gas smoke obscuring the crowd"
+  },
+  {
+    "category": "riot",
+    "description": "People overturning a police car"
+  },
+  {
+    "category": "riot",
+    "description": "A stampede of people running in panic"
+  },
+  {
+    "category": "riot",
+    "description": "Protesters hitting riot shields"
+  },
+  {
+    "category": "riot",
+    "description": "Water cannons spraying a violent crowd"
+  },
+  {
+    "category": "riot",
+    "description": "Hooligans fighting in a stadium"
+  },
+  {
+    "category": "riot",
+    "description": "People climbing on buses and destroying them"
+  },
+  {
+    "category": "riot",
+    "description": "Vandalism of public property by a group"
+  },
+  {
+    "category": "riot",
+    "description": "Flares burning in a dense crowd"
+  },
+  {
+    "category": "riot",
+    "description": "An angry mob chasing an individual"
+  },
+  {
+    "category": "riot",
+    "description": "Armed groups marching through streets"
+  },
+  {
+    "category": "riot",
+    "description": "Widespread fire and smoke in a city"
+  },
+  {
+    "category": "riot",
+    "description": "Looters running with stolen TVs"
+  },
+  {
+    "category": "riot",
+    "description": "People tearing down a fence or wall"
+  },
+  {
+    "category": "riot",
+    "description": "Chaos and disorder in a public square"
+  },
+  {
+    "category": "riot",
+    "description": "Large mob of people moving chaotically"
+  },
+  {
+    "category": "abuse",
+    "description": "One-sided physical beating of a passive victim"
+  },
+  {
+    "category": "abuse",
+    "description": "Person cowering and protecting head from blows"
+  },
+  {
+    "category": "abuse",
+    "description": "Aggressive pulling of hair and dragging on floor"
+  },
+  {
+    "category": "abuse",
+    "description": "Kicking a fallen victim repeatedly"
+  },
+  {
+    "category": "abuse",
+    "description": "Tying up a defenseless person against their will"
+  },
+  {
+    "category": "abuse",
+    "description": "A person being slapped hard in the face"
+  },
+  {
+    "category": "abuse",
+    "description": "Visuals of a belt or stick being used to hit"
+  },
+  {
+    "category": "abuse",
+    "description": "An adult shaking a child violently"
+  },
+  {
+    "category": "abuse",
+    "description": "A person being pushed into a wall and choked"
+  },
+  {
+    "category": "abuse",
+    "description": "Someone stepping on a person's head or body"
+  },
+  {
+    "category": "abuse",
+    "description": "Cruel treatment of an animal kicking or hitting"
+  },
+  {
+    "category": "abuse",
+    "description": "A person begging while being threatened with a hand"
+  },
+  {
+    "category": "abuse",
+    "description": "Forcing a person to kneel and striking them"
+  },
+  {
+    "category": "abuse",
+    "description": "Unbalanced aggression one attacker one victim"
+  },
+  {
+    "category": "abuse",
+    "description": "Visuals of a person being burned or cut intentionally"
+  },
+  {
+    "category": "abuse",
+    "description": "A group surrounding and bullying one person"
+  },
+  {
+    "category": "abuse",
+    "description": "Physical intimidation with a raised weapon"
+  },
+  {
+    "category": "abuse",
+    "description": "A person being dunked in water forcefully"
+  },
+  {
+    "category": "abuse",
+    "description": "Dragging a person by their clothes"
+  },
+  {
+    "category": "abuse",
+    "description": "Physical assault involving striking motion"
+  },
+  {
+    "category": "car_accident",
+    "description": "Vehicle flipping over multiple times"
+  },
+  {
+    "category": "car_accident",
+    "description": "High speed collision between two cars"
+  },
+  {
+    "category": "car_accident",
+    "description": "Car smashing into a concrete wall"
+  },
+  {
+    "category": "car_accident",
+    "description": "Smoke and steam rising from a crashed car"
+  },
+  {
+    "category": "car_accident",
+    "description": "Glass shattering and metal flying from impact"
+  },
+  {
+    "category": "car_accident",
+    "description": "A truck tipping over on its side"
+  },
+  {
+    "category": "car_accident",
+    "description": "A motorcycle rider thrown into the air"
+  },
+  {
+    "category": "car_accident",
+    "description": "Vehicle driving off a cliff or bridge"
+  },
+  {
+    "category": "car_accident",
+    "description": "A car spinning out of control into a ditch"
+  },
+  {
+    "category": "car_accident",
+    "description": "Dashcam view of a head-on collision"
+  },
+  {
+    "category": "car_accident",
+    "description": "A car plowing through a crowd of people"
+  },
+  {
+    "category": "car_accident",
+    "description": "Multi-vehicle pileup on a highway"
+  },
+  {
+    "category": "car_accident",
+    "description": "A car engulfed in flames after crashing"
+  },
+  {
+    "category": "car_accident",
+    "description": "Wheel detaching from a moving car"
+  },
+  {
+    "category": "car_accident",
+    "description": "A bus crashing into a building"
+  },
+  {
+    "category": "car_accident",
+    "description": "Sudden impact causing the camera to shake violently"
+  },
+  {
+    "category": "car_accident",
+    "description": "A car rolling down a steep hill"
+  },
+  {
+    "category": "car_accident",
+    "description": "Rear-end collision causing severe damage"
+  },
+  {
+    "category": "car_accident",
+    "description": "A vehicle hitting a cyclist"
+  },
+  {
+    "category": "car_accident",
+    "description": "Vehicle collision with high impact force"
+  },
+  {
+    "category": "explosion",
+    "description": "Sudden expanding fireball filling the screen"
+  },
+  {
+    "category": "explosion",
+    "description": "Thick black mushroom cloud rising rapidly"
+  },
+  {
+    "category": "explosion",
+    "description": "Debris and dust flying outwards from blast"
+  },
+  {
+    "category": "explosion",
+    "description": "Camera shaking violently from shockwave"
+  },
+  {
+    "category": "explosion",
+    "description": "Building collapsing instantly into rubble"
+  },
+  {
+    "category": "explosion",
+    "description": "A car bursting into flames and exploding"
+  },
+  {
+    "category": "explosion",
+    "description": "Grenade impact causing dirt to fly up"
+  },
+  {
+    "category": "explosion",
+    "description": "Industrial pipes bursting with fire"
+  },
+  {
+    "category": "explosion",
+    "description": "A suicide bomber detonation visual"
+  },
+  {
+    "category": "explosion",
+    "description": "Fireworks malfunction causing ground explosion"
+  },
+  {
+    "category": "explosion",
+    "description": "A gas station tank erupting in flames"
+  },
+  {
+    "category": "explosion",
+    "description": "Windows blowing out of a building simultaneously"
+  },
+  {
+    "category": "explosion",
+    "description": "A rocket impact creating a large crater"
+  },
+  {
+    "category": "explosion",
+    "description": "Sudden white flash followed by smoke"
+  },
+  {
+    "category": "explosion",
+    "description": "A boat exploding on the water"
+  },
+  {
+    "category": "explosion",
+    "description": "Structural failure causing massive dust cloud"
+  },
+  {
+    "category": "explosion",
+    "description": "Molotov cocktail hitting a wall and burning"
+  },
+  {
+    "category": "explosion",
+    "description": "A package detonating in a public space"
+  },
+  {
+    "category": "explosion",
+    "description": "Secondary explosions in a fire scene"
+  },
+  {
+    "category": "explosion",
+    "description": "Sudden expanding fireball visual"
+  }
+]

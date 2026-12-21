@@ -1,0 +1,41 @@
+output: ../outputs/prism
+model: Qwen/Qwen3-VL-4B-Instruct
+model_revision: ebb281ec70b05090aa6165b016eac8ec08e71b17
+pooling: score
+regularization: 0.01
+normal_null:
+  videos: 24
+  clips_per_video: 3
+  seed: 20260718
+  sampling: archived_normal_training_plan
+  prompt_conditions: all_training_category_combinations
+  location: median_after_alpha_interpolation
+fusion:
+  method: linear_rank
+  rank_population: anomaly
+  normal_target: lap
+  prism_weight: 0.2
+  missing_prism: lap
+datasets:
+  ucf:
+    tau: 0.2
+    alpha: 0.5
+    beta: 0.8
+    target_length: 100
+    train_list: ../list/ucf/train.csv
+    data_config: ucf.yaml
+    hidden: ../data/ucf/hidden
+    anchors: ../data/ucf/covariance.npz
+    covariance: ../data/ucf/covariance.npz
+    null_plan: ../data/ucf/normal_null_hidden.npz
+  xd:
+    tau: 0.1
+    alpha: 8.0
+    beta: 0.2
+    target_length: 64
+    train_list: ../list/xd/train.csv
+    data_config: xd.yaml
+    hidden: ../data/xd/hidden
+    anchors: ../data/xd/text_bank.npz
+    covariance: ../data/xd/text_bank.npz
+    null_plan: ../data/xd/normal_null_hidden.npz

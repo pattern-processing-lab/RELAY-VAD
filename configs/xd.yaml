@@ -1,0 +1,8 @@
+train_list: ../list/xd/train.csv
+test_list: ../list/xd/test.csv
+visual_prefix: ../data/xd/pe
+text_prefix: ../data/xd/simcse
+gt_dic_path: ../data/xd/frame_labels.pkl
+text_bank_path: ../data/xd/abnormal_simcse.npy
+prism_first_cache: ../data/xd/prism_routing.npz
+distill_teacher_cache: ../outputs/xd/seed{seed}/target.npz
